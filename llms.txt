@@ -1,0 +1,9 @@
+# /Umair Dental Practice/
+
+Canonical Origin: https://haseeb-demo.github.io/umair-dental-practice
+
+## LLM Resources
+
+- [Full Content](https://haseeb-demo.github.io/umair-dental-practice/llms-full.txt): Complete page content in markdown format.
+- [sitemap.xml](https://haseeb-demo.github.io/umair-dental-practice/sitemap.xml): XML sitemap for search engines and crawlers.
+- [robots.txt](https://haseeb-demo.github.io/umair-dental-practice/robots.txt): Crawler rules and permissions.
